@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23.",
  "posts": [
   {
    "n": 3,
@@ -303,7 +303,7 @@
    "pasta": "posts 01/11_2026-12-04_checklist-guarda-documentos",
    "legenda": "Você sabe por quanto tempo guardar os documentos fiscais da empresa?\n\nO Código Tributário Nacional prevê que os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos sejam conservados até a prescrição dos créditos tributários das operações a que se referem. Na prática, o prazo depende de cada tributo e de cada operação, e costumam ser guardados notas fiscais, guias, declarações, livros, folha, contratos e comprovantes de despesas.\n\nSe você tem documentos ou contratos que envolvem essa situação, leve a um advogado de sua confiança. A análise individual é o único caminho para identificar o que se aplica ao seu caso.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitotributario #planejamentotributario #documentosfiscais #direitoempresarial #contabilidade #informacaojuridica #dicasjuridicas",
    "conferir": [
-    "CTN, art. 195, parágrafo único: reconferir o texto vigente no Planalto.",
+    "Conferido em 30/11/2026: CTN, art. 195, parágrafo único, na base Jusratio.",
     "O texto não afirma número de anos de guarda: o prazo depende de cada tributo e de cada operação. Manter assim."
    ],
    "data_original": "2026-12-14",
@@ -316,10 +316,9 @@
    "data": "2026-12-18",
    "tema": "Reforma tributária e o ISS",
    "pasta": "posts 01/12_2026-12-07_reforma-iss",
-   "legenda": "Você sabe o que acontece com o ISS a partir de 2033?\n\nA Emenda Constitucional 132/2023 e a LC 214/2025 instituíram o IBS, a CBS e o Imposto Seletivo. Em 2026, o IBS é cobrado à alíquota estadual de 0,1%. De 2029 a 2032, as alíquotas do ISS e do ICMS caem por etapas, e o ADCT prevê a extinção desses impostos a partir de 2033. Cada atividade deve ser conferida na própria lei.\n\nA legislação sobre esse tema mudou recentemente, o que pode afetar situações em curso. Para entender como a alteração impacta o seu caso, procure um advogado de sua confiança que atue na área.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#reformatributaria #issqn #direitotributario #planejamentotributario #clinicasmedicas #informacaojuridica #educacaojuridica",
+   "legenda": "Você sabe o que acontece com o ISS a partir de 2033?\n\nA Emenda Constitucional 132/2023 e a LC 214/2025 instituíram o IBS, a CBS e o Imposto Seletivo. Em 2026, a alíquota estadual do IBS é de 0,1%, com recolhimento dispensado a quem cumprir as obrigações acessórias (LC 214/2025, art. 348, § 1º). De 2029 a 2032, as alíquotas do ISS e do ICMS caem por etapas, e o ADCT prevê a extinção desses impostos a partir de 2033. Cada atividade deve ser conferida na própria lei.\n\nA legislação sobre esse tema mudou recentemente, o que pode afetar situações em curso. Para entender como a alteração impacta o seu caso, procure um advogado de sua confiança que atue na área.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#reformatributaria #issqn #direitotributario #planejamentotributario #clinicasmedicas #informacaojuridica #educacaojuridica",
    "conferir": [
-    "EC 132/2023, ADCT (arts. 128 e 129), LC 214/2025 (art. 343) e LC 116/2003: reconferir no Planalto.",
-    "Alíquota estadual de IBS de 0,1% em 2026 e redução das alíquotas de ISS e ICMS de 2029 a 2032: conferir no texto vigente.",
+    "Conferido em 30/11/2026: ADCT, arts. 125, 126, 128 e 129, e LC 214/2025, arts. 343, 348 e 544, na base Jusratio. Slides 2 e 3 e legenda corrigidos: efeitos por etapas (Imposto Seletivo cobrado a partir de 2027) e dispensa de recolhimento em 2026.",
     "Regras setoriais da LC 214/2025 para serviços de saúde (art. 127) não foram conferidas; o slide só afirma que existem regimes específicos."
    ],
    "data_original": "2026-12-18",
@@ -425,6 +424,7 @@
    "pasta": "posts 05/31_2026-12-14_Tributario_clinica-medica-simples-nacional",
    "legenda": "O Simples Nacional não produz o mesmo resultado para todas as clínicas médicas. A atividade efetiva, a composição da folha e as regras vigentes precisam ser avaliadas periodicamente.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #SimplesNacional #TributaçãoNaSaúde #GestãoMédica",
    "conferir": [
+    "Conferido em 30/11/2026: fator r de 28% conferido na revisão do post 13; art. 3º, § 4º, e resoluções do CGSN não relidos.",
     "LC 123/2006, art. 3º, § 4º (impedimentos), e art. 18, §§ 5º-J, 5º-K e 5º-M (relação entre folha e receita, 28%). Resoluções do CGSN não lidas.",
     "Reconfirmar: LC nº 123/2006; resoluções vigentes do Comitê Gestor do Simples Nacional; Portal do Simples Nacional."
    ],
@@ -455,6 +455,7 @@
    "pasta": "posts 05/33_2026-12-15_Tributario_issqn-municipio",
    "legenda": "A análise do ISS não se limita à alíquota. Natureza do serviço, local da prestação, legislação municipal e emissão correta da nota fiscal também são relevantes.\n\nEm regra, o ISS é devido no município do estabelecimento prestador, mas a LC 116/2003 prevê exceções (art. 3º).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQN #TributaçãoMunicipal #PrestaçãoDeServiços #DireitoTributário",
    "conferir": [
+    "Conferido em 30/11/2026: LC 116/2003, art. 3º, na base Jusratio.",
     "LC 116/2003, art. 3º: a regra é o local do estabelecimento prestador, com exceções. O título \"município da prestação\" pode sugerir o local da execução. Foi acrescentada uma frase à legenda; o titular aprovou em 30/11/2026 sem mudança na arte.",
     "Reconfirmar: Lei Complementar nº 116/2003; legislação do município competente; Portal Nacional da NFS-e."
    ],
@@ -515,6 +516,7 @@
    "pasta": "posts 05/37_2026-12-17_Tributario_equiparacao-servico-nao-nome",
    "legenda": "A chamada equiparação hospitalar não decorre apenas do nome da empresa ou da existência de uma clínica. A natureza dos serviços e os requisitos legais devem ser comprovados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #ClínicasMédicas #DireitoTributário #ServiçosDeSaúde",
    "conferir": [
+    "Conferido em 30/11/2026: Lei 9.249/1995, art. 15, e tese do Tema 217/STJ, na base Jusratio; IN RFB 1.700/2017 e Tema 1427 não relidos.",
     "Lei 9.249/1995, art. 15; STJ, Tema 217; IN RFB 1.700/2017, art. 33, na redação que exige sociedade empresária \"de fato e de direito\" e exclui consultas médicas simples e cessão de mão de obra. Para odontologia, o STJ afetou o Tema 1427 (pendente).",
     "Reconfirmar: Lei nº 9.249/1995; Lei nº 11.727/2008; IN RFB nº 1.700/2017; normas sanitárias."
    ],
