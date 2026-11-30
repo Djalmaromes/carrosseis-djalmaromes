@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada).",
  "posts": [
   {
    "n": 3,
@@ -405,6 +405,231 @@
    "aprovado": true,
    "retido": false,
    "hora": "08:00"
+  },
+  {
+   "n": 30,
+   "data": "2026-12-11",
+   "hora": "17:00",
+   "tema": "Obrigação principal e obrigação acessória: qual é a diferença?",
+   "pasta": "posts 05/30_2026-12-11_Tributario_obrigacao-principal-e-acessoria",
+   "legenda": "Recolher o tributo é apenas parte da conformidade. Declarações, notas, registros e demais obrigações formais também precisam ser corretamente cumpridos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ObrigaçõesFiscais #ComplianceFiscal #GestãoTributária #DireitoTributário",
+   "conferir": [
+    "CTN, art. 113, §§ 1º a 3º.",
+    "Reconfirmar: Arts. 113 a 115 do Código Tributário Nacional; normas específicas de cada obrigação."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 31,
+   "data": "2026-12-14",
+   "hora": "17:00",
+   "tema": "Clínica médica no Simples Nacional: o faturamento não é o único fator",
+   "pasta": "posts 05/31_2026-12-14_Tributario_clinica-medica-simples-nacional",
+   "legenda": "O Simples Nacional não produz o mesmo resultado para todas as clínicas médicas. A atividade efetiva, a composição da folha e as regras vigentes precisam ser avaliadas periodicamente.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #SimplesNacional #TributaçãoNaSaúde #GestãoMédica",
+   "conferir": [
+    "LC 123/2006, art. 3º, § 4º (impedimentos), e art. 18, §§ 5º-J, 5º-K e 5º-M (relação entre folha e receita, 28%). Resoluções do CGSN não lidas.",
+    "Reconfirmar: LC nº 123/2006; resoluções vigentes do Comitê Gestor do Simples Nacional; Portal do Simples Nacional."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 32,
+   "data": "2026-12-15",
+   "hora": "08:00",
+   "tema": "Planejamento tributário na saúde: por onde começar?",
+   "pasta": "posts 05/32_2026-12-15_Tributario_planejamento-por-onde-comecar",
+   "legenda": "O planejamento tributário responsável começa pela compreensão integral da atividade empresarial. Regime tributário, estrutura societária, folha, obrigações e natureza dos serviços devem ser avaliados conjuntamente.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#PlanejamentoTributário #DireitoTributário #GestãoNaSaúde #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Tributário Nacional; legislação dos regimes tributários; normas específicas da atividade examinada."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 33,
+   "data": "2026-12-15",
+   "hora": "17:00",
+   "tema": "ISSQN: por que o município da prestação importa?",
+   "pasta": "posts 05/33_2026-12-15_Tributario_issqn-municipio",
+   "legenda": "A análise do ISS não se limita à alíquota. Natureza do serviço, local da prestação, legislação municipal e emissão correta da nota fiscal também são relevantes.\n\nEm regra, o ISS é devido no município do estabelecimento prestador, mas a LC 116/2003 prevê exceções (art. 3º).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQN #TributaçãoMunicipal #PrestaçãoDeServiços #DireitoTributário",
+   "conferir": [
+    "LC 116/2003, art. 3º: a regra é o local do estabelecimento prestador, com exceções. O título \"município da prestação\" pode sugerir o local da execução. Foi acrescentada uma frase à legenda; o titular aprovou em 30/11/2026 sem mudança na arte.",
+    "Reconfirmar: Lei Complementar nº 116/2003; legislação do município competente; Portal Nacional da NFS-e."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 34,
+   "data": "2026-12-16",
+   "hora": "08:00",
+   "tema": "Hospitais: complexidade operacional também é complexidade tributária",
+   "pasta": "posts 05/34_2026-12-16_Tributario_hospitais-complexidade",
+   "legenda": "A análise tributária hospitalar exige visão integrada das receitas, custos, contratos, materiais, profissionais, notas fiscais e obrigações acessórias.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #GestãoHospitalar #TributaçãoNaSaúde #ComplianceFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação do IRPJ e da CSLL; LC nº 116/2003; normas da Receita Federal, Anvisa e legislação municipal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 35,
+   "data": "2026-12-16",
+   "hora": "17:00",
+   "tema": "Reforma Tributária: o que muda na lógica da tributação do consumo?",
+   "pasta": "posts 05/35_2026-12-16_Tributario_reforma-ibs-cbs",
+   "legenda": "A Reforma Tributária altera progressivamente a estrutura da tributação sobre o consumo. Empresas de saúde precisarão acompanhar regulamentação, transição, documentos e sistemas.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #IBS #CBS #EmpresasDeSaúde #GestãoTributária",
+   "conferir": [
+    "CF, art. 156-A; LC 214/2025, art. 1º (IBS de competência compartilhada; CBS da União); LC 227/2026 vigente. Regras de transição do ADCT não relidas.",
+    "Reconfirmar: Emenda Constitucional nº 132/2023; Lei Complementar nº 214/2025; Lei Complementar nº 227/2026."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 36,
+   "data": "2026-12-17",
+   "hora": "08:00",
+   "tema": "Contrato social e operação real precisam falar a mesma língua",
+   "pasta": "posts 05/36_2026-12-17_Tributario_contrato-social-e-operacao",
+   "legenda": "A organização societária não deve existir apenas no papel. Contrato social, cadastros, licenças, notas fiscais e operação precisam guardar coerência.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#OrganizaçãoSocietária #ContratoSocial #ComplianceTributário #GestãoEmpresarial",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; normas da Redesim e das juntas comerciais; legislação tributária relacionada às atividades."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 37,
+   "data": "2026-12-17",
+   "hora": "17:00",
+   "tema": "Equiparação hospitalar: o benefício se relaciona ao serviço, não ao nome",
+   "pasta": "posts 05/37_2026-12-17_Tributario_equiparacao-servico-nao-nome",
+   "legenda": "A chamada equiparação hospitalar não decorre apenas do nome da empresa ou da existência de uma clínica. A natureza dos serviços e os requisitos legais devem ser comprovados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #ClínicasMédicas #DireitoTributário #ServiçosDeSaúde",
+   "conferir": [
+    "Lei 9.249/1995, art. 15; STJ, Tema 217; IN RFB 1.700/2017, art. 33, na redação que exige sociedade empresária \"de fato e de direito\" e exclui consultas médicas simples e cessão de mão de obra. Para odontologia, o STJ afetou o Tema 1427 (pendente).",
+    "Reconfirmar: Lei nº 9.249/1995; Lei nº 11.727/2008; IN RFB nº 1.700/2017; normas sanitárias."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 38,
+   "data": "2026-12-18",
+   "hora": "17:00",
+   "tema": "Cinco sinais de que a operação tributária precisa ser revisada",
+   "pasta": "posts 05/38_2026-12-18_Tributario_cinco-sinais-revisao",
+   "legenda": "Mudanças no faturamento, nos serviços, na equipe ou na estrutura societária podem exigir a revisão do tratamento tributário e dos controles internos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#RiscoFiscal #ComplianceTributário #GestãoPreventiva #EmpresasDeSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação dos tributos envolvidos; normas cadastrais, fiscais e contábeis vigentes."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 39,
+   "data": "2026-12-21",
+   "hora": "17:00",
+   "tema": "Qual regime tributário combina com a operação da empresa?",
+   "pasta": "posts 05/39_2026-12-21_Tributario_qual-regime-tributario",
+   "legenda": "A opção tributária não deve se apoiar apenas no faturamento. Margem, folha, despesas, atividade, estrutura societária e obrigações acessórias influenciam o resultado.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#SimplesNacional #LucroPresumido #LucroReal #GestãoTributária",
+   "conferir": [
+    "Descrições dos regimes são formulações gerais. A definição de lucro real como resultado contábil ajustado não foi conferida em fonte nesta rodada.",
+    "Reconfirmar: Lei Complementar nº 123/2006; legislação do IRPJ e da CSLL; orientações da Receita Federal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 40,
+   "data": "2026-12-22",
+   "hora": "08:00",
+   "tema": "ISSQN fixo: o nome da sociedade não resolve o enquadramento",
+   "pasta": "posts 05/40_2026-12-22_Tributario_issqn-fixo-nome-sociedade",
+   "legenda": "A denominação “sociedade simples” ou “sociedade profissional” não assegura, isoladamente, o ISSQN fixo. A atividade efetivamente exercida e os requisitos legais precisam ser comprovados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSFixo #SociedadeProfissional #ClínicasMédicas #ClínicasOdontológicas",
+   "conferir": [
+    "STJ, Tema 1323 (j. 08/10/2025): a forma limitada não impede, por si só, o ISS fixo, observados cumulativamente prestação pessoal, responsabilidade técnica individual e inexistência de estrutura empresarial descaracterizadora. A arte é compatível. DL 406/1968 não relido; lei municipal a conferir caso a caso.",
+    "Reconfirmar: Art. 9º do Decreto-Lei nº 406/1968, na parte recepcionada; LC nº 116/2003; legislação municipal; jurisprudência oficial aplicável."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 41,
+   "data": "2026-12-22",
+   "hora": "17:00",
+   "tema": "Diagnóstico tributário: a base de uma decisão segura",
+   "pasta": "posts 05/41_2026-12-22_Tributario_diagnostico-tributario",
+   "legenda": "Antes de comparar regimes tributários, é necessário compreender como a empresa funciona, quais serviços presta e como suas receitas e custos estão organizados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#DiagnósticoTributário #PlanejamentoEmpresarial #GestãoFiscal #EmpresasDeSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; documentos fiscais e contábeis da empresa; legislação federal e municipal aplicável."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 42,
+   "data": "2026-12-23",
+   "hora": "08:00",
+   "tema": "Serviços de saúde na Reforma Tributária: por que a atividade precisa ser corretamente identificada?",
+   "pasta": "posts 05/42_2026-12-23_Tributario_saude-reforma-classificacao",
+   "legenda": "Na transição da Reforma Tributária, a identificação adequada dos serviços será essencial para a aplicação correta das regras. A análise deve considerar a legislação e a operação efetiva.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #ServiçosDeSaúde #IBS #CBS #ComplianceTributário",
+   "conferir": [
+    "LC 214/2025, art. 130: a redução alcança os serviços de saúde relacionados no Anexo III (a arte não cita percentual). Anexo III não lido.",
+    "Reconfirmar: EC nº 132/2023; LC nº 214/2025; LC nº 227/2026; atos regulamentares posteriores; lista oficial de serviços da NFS-e."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 43,
+   "data": "2026-12-23",
+   "hora": "17:00",
+   "tema": "Clínica odontológica: como estruturar a análise tributária?",
+   "pasta": "posts 05/43_2026-12-23_Tributario_clinica-odontologica-analise",
+   "legenda": "Clínicas odontológicas podem reunir diferentes serviços e formas de contratação. O diagnóstico deve considerar a operação real e os documentos fiscais, societários e contábeis.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #Odontologia #PlanejamentoTributário #GestãoOdontológica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: LC nº 123/2006; LC nº 116/2003; legislação municipal; códigos nacionais de tributação da NFS-e."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 44,
+   "data": "2026-12-28",
+   "hora": "17:00",
+   "tema": "Equiparação hospitalar: quais documentos sustentam a análise?",
+   "pasta": "posts 05/44_2026-12-28_Tributario_equiparacao-documentos",
+   "legenda": "O exame da equiparação hospitalar é documental e operacional. A análise deve conectar atividade, forma empresarial, conformidade sanitária e escrituração.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #DocumentaçãoFiscal #ComplianceNaSaúde #PlanejamentoTributário",
+   "conferir": [
+    "Mesmas fontes da publicação 10. A lista de documentos é método, não exigência legal exaustiva (a arte diz que não há checklist universal). Normas sanitárias não lidas.",
+    "Reconfirmar: Lei nº 9.249/1995; Lei nº 11.727/2008; IN RFB nº 1.700/2017; normas oficiais da Anvisa e órgãos sanitários locais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
   }
  ]
 }
