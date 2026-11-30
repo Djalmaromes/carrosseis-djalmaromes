@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29. Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 75 a 89 (6 imagens cada).",
  "posts": [
   {
    "n": 3,
@@ -1062,6 +1062,231 @@
    "conferir": [
     "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
     "Reconfirmar: Legislação federal, estadual e municipal aplicável; normas sanitárias e contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 75,
+   "data": "2027-01-22",
+   "hora": "08:00",
+   "tema": "Regime de caixa e regime de competência: atenção ao reconhecimento da receita",
+   "pasta": "posts 08/75_2027-01-22_Tributario_caixa-e-competencia",
+   "legenda": "A diferença entre faturamento e recebimento exige controles precisos. O critério de reconhecimento depende do regime e das condições previstas na legislação.\n\nNo Simples Nacional, desde 1º de janeiro de 2027 a apuração mensal considera a receita bruta auferida no mês, sem a antiga opção pelo regime de caixa (LC 123/2006, art. 18, § 3º, na redação da LC 214/2025).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#RegimeDeCaixa #RegimeDeCompetência #LucroPresumido #ConformidadeFiscal",
+   "conferir": [
+    "LC 214/2025, art. 517, nova redação do art. 18, § 3º, da LC 123/2006, com efeitos em 2027 (art. 544), na base Jusratio: não traz a opção pela receita recebida. Notícias oficiais da Receita Federal (14/08/2026) e da Secom (25/11/2026, Resolução CGSN 196/2026) informam o fim do regime de caixa no Simples e a regra de transição: valores de operações até 31/12/2026 não recebidos entram na apuração de dezembro/2026. DOU e texto da resolução não lidos. A arte é genérica e compatível; frase acrescentada à legenda.",
+    "Reconfirmar: LC nº 123/2006; legislação do IRPJ e da CSLL; atos da Receita Federal e do CGSN; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 76,
+   "data": "2027-01-22",
+   "hora": "17:00",
+   "tema": "Acordo de sócios: prevenção para decisões empresariais",
+   "pasta": "posts 08/76_2027-01-22_Tributario_acordo-de-socios",
+   "legenda": "O acordo de sócios pode organizar decisões, impasses, entrada, saída e deveres. O conteúdo deve ser compatível com o contrato social e a legislação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#AcordoDeSócios #OrganizaçãoSocietária #Governança #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; Lei nº 6.404/1976, quando aplicável; atos de registro empresarial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 77,
+   "data": "2027-01-25",
+   "hora": "08:00",
+   "tema": "Governança tributária: quem responde por cada informação?",
+   "pasta": "posts 08/77_2027-01-25_Tributario_governanca-responsabilidades",
+   "legenda": "A conformidade tributária depende de informações produzidas por diferentes áreas. Definir responsáveis, validadores, prazos e evidências favorece a governança.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#GovernançaTributária #GestãoDeRiscos #ConformidadeFiscal #GestãoEmpresarial",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação societária; normas das obrigações acessórias e profissionais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 78,
+   "data": "2027-01-25",
+   "hora": "17:00",
+   "tema": "Licença sanitária e equiparação hospitalar",
+   "pasta": "posts 08/78_2027-01-25_Tributario_licenca-sanitaria-equiparacao",
+   "legenda": "Na equiparação hospitalar, a documentação sanitária deve ser válida e compatível com a atividade, o endereço e o período analisado. Ela não substitui os demais requisitos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #LicençaSanitária #ClínicasMédicas #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 9.249/1995; normas da Anvisa e vigilância local; atos da Receita Federal; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 79,
+   "data": "2027-01-26",
+   "hora": "08:00",
+   "tema": "Clínicas médicas: faturamento por operadoras exige conciliação",
+   "pasta": "posts 08/79_2027-01-26_Tributario_clinicas-faturamento-operadoras",
+   "legenda": "No relacionamento com operadoras, atendimento, guia, fatura, glosa, recurso e pagamento integram um único fluxo. A conciliação deve preservar a rastreabilidade.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #FaturamentoMédico #ConformidadeFiscal #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária do regime; normas da ANS; contratos com operadoras; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 80,
+   "data": "2027-01-26",
+   "hora": "17:00",
+   "tema": "ISSQN fixo: mudanças no quadro profissional exigem revisão",
+   "pasta": "posts 08/80_2027-01-26_Tributario_issqn-quadro-profissional",
+   "legenda": "Sociedades sujeitas ao estudo do ISSQN fixo devem revisar documentos e operação quando houver alteração de sócios ou profissionais.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #CadastroMunicipal #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 81,
+   "data": "2027-01-27",
+   "hora": "08:00",
+   "tema": "Créditos de IBS e CBS na saúde: a cadeia de fornecedores importa",
+   "pasta": "posts 08/81_2027-01-27_Tributario_saude-creditos-ibs-cbs",
+   "legenda": "A sistemática de IBS e CBS conecta operações de entrada e saída. Clínicas e hospitais devem mapear fornecedores, documentos e regras de creditamento.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #IBS #CBS #GestãoNaSaúde",
+   "conferir": [
+    "LC 214/2025, art. 47, na base Jusratio: o crédito depende, entre outros requisitos, da extinção dos débitos, de destaque no documento fiscal eletrônico idôneo e da exclusão de uso ou consumo pessoal. A arte é genérica e compatível. Regulamentos não examinados.",
+    "Reconfirmar: EC nº 132/2023; LC nº 214/2025; LC nº 227/2026; regulamentos e orientações oficiais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 82,
+   "data": "2027-01-27",
+   "hora": "17:00",
+   "tema": "Hospitais: inventário e perdas de medicamentos",
+   "pasta": "posts 08/82_2027-01-27_Tributario_hospitais-inventario-medicamentos",
+   "legenda": "Inventário, dispensação, devoluções e perdas de medicamentos devem possuir registros consistentes. A baixa sem evidência pode comprometer a rastreabilidade.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #EstoqueHospitalar #GestãoHospitalar #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Normas da Anvisa; legislação tributária estadual e federal; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 83,
+   "data": "2027-01-28",
+   "hora": "08:00",
+   "tema": "Clínicas médicas com múltiplos CNAEs: cadastro deve refletir a atividade",
+   "pasta": "posts 08/83_2027-01-28_Tributario_clinicas-multiplos-cnaes",
+   "legenda": "CNAE, objeto social, licenças, contratos e notas fiscais precisam representar os serviços efetivamente prestados pela clínica médica.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #CNAE #RegularidadeFiscal #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Normas da CONCLA/IBGE; registro empresarial; legislação tributária, municipal e sanitária."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 84,
+   "data": "2027-01-28",
+   "hora": "17:00",
+   "tema": "Equiparação hospitalar: como formar um conjunto de evidências?",
+   "pasta": "posts 08/84_2027-01-28_Tributario_equiparacao-conjunto-de-evidencias",
+   "legenda": "A análise da equiparação hospitalar exige um conjunto coerente de evidências societárias, sanitárias, contratuais, operacionais, fiscais e contábeis.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #Documentação #PlanejamentoTributário #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 9.249/1995; atos da Receita Federal; normas sanitárias; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 85,
+   "data": "2027-01-29",
+   "hora": "08:00",
+   "tema": "Clínicas odontológicas: glosas e ajustes no faturamento",
+   "pasta": "posts 08/85_2027-01-29_Tributario_odontologia-glosas",
+   "legenda": "Glosas e recursos precisam estar conectados às guias, lotes, demonstrativos, documentos fiscais e registros contábeis da clínica odontológica.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #FaturamentoOdontológico #ConformidadeFiscal #GestãoOdontológica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária; normas da ANS; contratos com operadoras; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 86,
+   "data": "2027-01-29",
+   "hora": "17:00",
+   "tema": "Documentos tributários: organização para além do prazo legal",
+   "pasta": "posts 08/86_2027-01-29_Tributario_documentos-tributarios",
+   "legenda": "Um arquivo somente cumpre sua função quando pode ser localizado, identificado e relacionado à operação correspondente. A política de guarda deve observar cada documento.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#DocumentaçãoFiscal #PlanejamentoTributário #GestãoDeRiscos #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação das obrigações tributárias; normas contábeis, societárias e setoriais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 87,
+   "data": "2027-02-01",
+   "hora": "08:00",
+   "tema": "Fiscalização municipal do ISSQN fixo: quais documentos podem ser examinados?",
+   "pasta": "posts 08/87_2027-02-01_Tributario_issqn-fiscalizacao-municipal",
+   "legenda": "O regime de ISSQN fixo pode ser verificado pela administração municipal. Contrato, cadastro, notas e realidade operacional devem apresentar coerência.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #FiscalizaçãoTributária #SociedadesProfissionais #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; LC nº 225/2025, quando aplicável."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 88,
+   "data": "2027-02-01",
+   "hora": "17:00",
+   "tema": "Laboratório próprio ou terceirizado: o que muda na organização?",
+   "pasta": "posts 08/88_2027-02-01_Tributario_laboratorio-proprio-ou-terceirizado",
+   "legenda": "Laboratório próprio e contratação externa produzem fluxos distintos. A clínica deve mapear responsabilidades, insumos, documentos e exigências sanitárias.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #PrótesesOdontológicas #GestãoOdontológica #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária, estadual e municipal; normas sanitárias e do sistema profissional."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 89,
+   "data": "2027-02-02",
+   "hora": "08:00",
+   "tema": "Hospitais: glosas também afetam controles tributários",
+   "pasta": "posts 08/89_2027-02-02_Tributario_hospitais-glosas",
+   "legenda": "Glosas hospitalares repercutem em faturamento, recebimentos e registros. A conciliação deve alcançar todos os sistemas que representam a operação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #FaturamentoHospitalar #GestãoHospitalar #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária; normas da ANS; contratos e normas contábeis."
    ],
    "slides": 6,
    "aprovado": true,
