@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada).",
  "posts": [
   {
    "n": 3,
@@ -837,6 +837,231 @@
    "conferir": [
     "Compatível com os requisitos cumulativos do STJ, Tema 1323. Lei municipal a conferir.",
     "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; jurisprudência oficial atualizada."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 60,
+   "data": "2026-12-29",
+   "hora": "08:00",
+   "tema": "Escolha anual do regime: decisão exige preparação",
+   "pasta": "posts 07/60_2026-12-29_Tributario_escolha-anual-do-regime",
+   "legenda": "A escolha do regime não deve ser deixada para o último momento. Histórico, projeções e obrigações precisam ser avaliados antes da forma legal de opção.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#RegimeTributário #LucroPresumido #LucroReal #SimplesNacional",
+   "conferir": [
+    "Lucro presumido: a opção é definitiva no ano e se manifesta com o primeiro pagamento (Lei 9.430/1996, art. 26; Lei 9.718/1998, art. 13). Simples Nacional: busca na web (fonte externa, não oficial) indica que, para 2027, a opção foi antecipada e se encerrou em 15/10/2026 (Resoluções CGSN 186 e 194/2026), enquanto o texto da LC 123, art. 16, § 2º, na base consultada ainda registra janeiro. Conferir as resoluções no DOU antes de publicar.",
+    "Reconfirmar: LC nº 123/2006; Leis nº 9.249/1995 e nº 9.430/1996; atos anuais da Receita Federal e do CGSN."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 61,
+   "data": "2027-01-13",
+   "hora": "08:00",
+   "tema": "Pró-labore e distribuição de lucros: funções diferentes",
+   "pasta": "posts 07/61_2027-01-13_Tributario_pro-labore-e-lucros",
+   "legenda": "Pró-labore remunera trabalho; distribuição de lucros decorre do resultado apurado. A documentação e a contabilidade devem refletir corretamente cada natureza.\n\nDesde 2026, lucros e dividendos pagos pela mesma pessoa jurídica à mesma pessoa física residente no Brasil acima de R$ 50.000,00 em um mês sofrem retenção de 10% de imposto de renda na fonte, ressalvadas as hipóteses legais (Lei 9.250/1995, art. 6º-A).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#OrganizaçãoSocietária #PróLabore #DistribuiçãoDeLucros #DireitoTributário",
+   "conferir": [
+    "Lei 9.249/1995, art. 10, e Lei 9.250/1995, art. 6º-A (Lei 15.270/2025). A arte não menciona a retenção sobre lucros; frase acrescentada à legenda. Tributação mínima anual e eventuais decisões judiciais sobre a lei não foram examinadas.",
+    "Reconfirmar: Código Civil; Lei nº 9.249/1995; legislação previdenciária; normas contábeis e atos da Receita Federal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 62,
+   "data": "2027-01-13",
+   "hora": "17:00",
+   "tema": "Calendário fiscal: prevenção também depende de prazos",
+   "pasta": "posts 07/62_2027-01-13_Tributario_calendario-fiscal",
+   "legenda": "O calendário fiscal integra documentos, responsáveis e datas. A conferência periódica é indispensável porque vencimentos e regras podem variar.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#CalendárioFiscal #ConformidadeFiscal #GestãoTributária #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Agenda Tributária da Receita Federal; legislação estadual e municipal aplicável."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 63,
+   "data": "2027-01-14",
+   "hora": "08:00",
+   "tema": "Serviço realizado em hospital de terceiro: o local não encerra a análise",
+   "pasta": "posts 07/63_2027-01-14_Tributario_equiparacao-hospital-de-terceiro",
+   "legenda": "A realização de procedimentos em hospital de terceiro não autoriza conclusão automática. O enquadramento depende da atividade própria da empresa e dos requisitos legais.\n\nNa regulamentação da Receita Federal (IN RFB 1.700/2017, art. 33, § 4º, V), a base reduzida não se aplica à cessão de mão de obra médica a hospitais quando a empresa não responde diretamente pelo atendimento, nem pela organização, execução ou assunção dos riscos da atividade.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #ClínicasMédicas #DireitoTributário #SegurançaJurídica",
+   "conferir": [
+    "IN RFB 1.700/2017, art. 33, § 4º, V (redação da IN RFB 2.343/2026): exclui a cessão de mão de obra médica nas condições indicadas. A arte é compatível; frase acrescentada à legenda.",
+    "Reconfirmar: Lei nº 9.249/1995; atos da Receita Federal; jurisprudência oficial do STJ, inclusive precedentes sobre serviços em estruturas de terceiros."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 64,
+   "data": "2027-01-14",
+   "hora": "17:00",
+   "tema": "Cenários tributários: comparar antes de decidir",
+   "pasta": "posts 07/64_2027-01-14_Tributario_cenarios-tributarios",
+   "legenda": "Uma decisão tributária responsável deve considerar mais de um cenário. Premissas, sazonalidade, estrutura e obrigações precisam ser comparadas com dados verificáveis.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#PlanejamentoTributário #GestãoEmpresarial #DireitoTributário #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação dos regimes comparados; atos da Receita Federal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 65,
+   "data": "2027-01-15",
+   "hora": "08:00",
+   "tema": "Clínicas médicas: retenções na fonte exigem conferência",
+   "pasta": "posts 07/65_2027-01-15_Tributario_retencoes-na-fonte",
+   "legenda": "As retenções na fonte devem ser conferidas operação por operação. Natureza do serviço, contratante, regime e documentação influenciam a análise.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #RetençõesTributárias #ConformidadeFiscal #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Leis nº 9.430/1996 e nº 10.833/2003; IN RFB nº 1.234/2012 e atos posteriores; LC nº 116/2003; legislação municipal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 66,
+   "data": "2027-01-15",
+   "hora": "17:00",
+   "tema": "Sociedade multidisciplinar e ISSQN fixo",
+   "pasta": "posts 07/66_2027-01-15_Tributario_issqn-multidisciplinar",
+   "legenda": "Sociedades multidisciplinares exigem análise específica para o ISSQN fixo. Profissões, sócios, responsabilidades, operação e lei municipal devem ser considerados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #DireitoTributário #GestãoNaSaúde",
+   "conferir": [
+    "Compatível com os requisitos cumulativos do STJ, Tema 1323. DL 406/1968 não relido; lei municipal a conferir. O encerramento tem título sobre a foto.",
+    "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 67,
+   "data": "2027-01-18",
+   "hora": "08:00",
+   "tema": "Serviços de saúde e redução de alíquotas no IBS e na CBS",
+   "pasta": "posts 07/67_2027-01-18_Tributario_saude-reducao-ibs-cbs",
+   "legenda": "A legislação da Reforma Tributária prevê tratamento específico para determinados serviços de saúde. A aplicação não é automática e depende da classificação e dos requisitos vigentes.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #IBS #CBS #ServiçosDeSaúde",
+   "conferir": [
+    "LC 214/2025, art. 130: a redução alcança os serviços de saúde relacionados no Anexo III (a arte não cita percentual). Anexo III não lido.",
+    "Reconfirmar: EC nº 132/2023; LC nº 214/2025; LC nº 227/2026; regulamentos e orientações oficiais da Receita Federal e do CGIBS."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 68,
+   "data": "2027-01-18",
+   "hora": "17:00",
+   "tema": "Clínicas médicas: contratos com profissionais e realidade operacional",
+   "pasta": "posts 07/68_2027-01-18_Tributario_contratos-com-profissionais",
+   "legenda": "Contratos com profissionais da saúde precisam refletir a relação efetivamente praticada. A simples nomenclatura adotada não substitui a análise dos fatos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #Contratos #GestãoNaSaúde #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; CLT; legislação previdenciária e tributária; normas dos conselhos profissionais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 69,
+   "data": "2027-01-19",
+   "hora": "08:00",
+   "tema": "Equiparação hospitalar: segregação entre consultas e procedimentos",
+   "pasta": "posts 07/69_2027-01-19_Tributario_equiparacao-consultas-procedimentos",
+   "legenda": "Quando uma clínica reúne consultas e procedimentos, a segregação precisa existir na operação e na documentação. Lançamentos contábeis isolados não criam enquadramento.\n\nSegundo o STJ (Tema 217), as simples consultas médicas ficam fora do conceito de serviços hospitalares, e a Receita Federal aplica a exclusão ainda que realizadas em hospitais (IN RFB 1.700/2017, art. 33, § 4º, IV).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #SegregaçãoDeReceitas #ClínicasMédicas #PlanejamentoTributário",
+   "conferir": [
+    "STJ, Tema 217, e IN RFB 1.700/2017, art. 33, § 4º, IV. A arte é compatível, mas não informa a exclusão das consultas simples; frase acrescentada à legenda.",
+    "Reconfirmar: Lei nº 9.249/1995; legislação contábil e fiscal; atos da Receita Federal; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 70,
+   "data": "2027-01-19",
+   "hora": "17:00",
+   "tema": "Clínicas odontológicas: materiais e próteses precisam de rastreabilidade",
+   "pasta": "posts 07/70_2027-01-19_Tributario_odontologia-materiais-proteses",
+   "legenda": "Materiais, próteses e serviços laboratoriais devem possuir documentação compatível com sua aquisição, destinação e registro na clínica odontológica.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #GestãoOdontológica #ConformidadeFiscal #PlanejamentoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: LC nº 116/2003; legislação estadual e municipal; normas sanitárias, profissionais e contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 71,
+   "data": "2027-01-20",
+   "hora": "08:00",
+   "tema": "ISSQN fixo: estrutura empresarial pode ser relevante",
+   "pasta": "posts 07/71_2027-01-20_Tributario_issqn-estrutura-empresarial",
+   "legenda": "No ISSQN fixo, porte, equipe ou número de profissionais não devem ser avaliados isoladamente. O exame é conjunto e depende da legislação municipal.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #ConformidadeFiscal #DireitoTributário",
+   "conferir": [
+    "Compatível com o STJ, Tema 1323 (estrutura empresarial que descaracterize o caráter personalíssimo). Lei municipal a conferir.",
+    "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; jurisprudência oficial atualizada."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 72,
+   "data": "2027-01-20",
+   "hora": "17:00",
+   "tema": "Clínicas odontológicas com mais de uma unidade",
+   "pasta": "posts 07/72_2027-01-20_Tributario_odontologia-mais-unidades",
+   "legenda": "A abertura de nova unidade envolve decisões societárias, fiscais, sanitárias e operacionais. O modelo deve ser definido antes do início das atividades.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #ExpansãoEmpresarial #OrganizaçãoSocietária #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; normas de registro empresarial; LC nº 116/2003; legislação municipal e sanitária."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 73,
+   "data": "2027-01-21",
+   "hora": "08:00",
+   "tema": "Hospitais e prestadores terceiros: responsabilidades precisam ser delimitadas",
+   "pasta": "posts 07/73_2027-01-21_Tributario_hospitais-terceiros",
+   "legenda": "A contratação de terceiros em hospitais deve delimitar serviços, responsabilidades, faturamento, documentos e fluxos de informação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #GestãoHospitalar #Contratos #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; legislação tributária, trabalhista e sanitária; normas da Anvisa."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 74,
+   "data": "2027-01-21",
+   "hora": "17:00",
+   "tema": "Hospitais: materiais, medicamentos e serviços na documentação fiscal",
+   "pasta": "posts 07/74_2027-01-21_Tributario_hospitais-documentacao-fiscal",
+   "legenda": "A operação hospitalar pode reunir diferentes componentes. A documentação fiscal e contábil deve refletir a composição efetiva e manter rastreabilidade.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #GestãoHospitalar #DocumentaçãoFiscal #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação federal, estadual e municipal aplicável; normas sanitárias e contábeis."
    ],
    "slides": 6,
    "aprovado": true,
