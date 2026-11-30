@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29.",
  "posts": [
   {
    "n": 3,
@@ -378,7 +378,7 @@
    "pasta": "posts 02/16_2026-12-16_rescisao-trabalhista-erros-comuns",
    "legenda": "Você conferiu cada parcela antes de assinar a rescisão?\n\nA CLT, no art. 477, exige que o recibo especifique a natureza e o valor de cada parcela, e a quitação vale apenas para as parcelas discriminadas. A lei também fixa prazo de dez dias para entrega dos documentos e pagamento das verbas, limita a compensação a um mês de remuneração e prevê a anotação da extinção na carteira de trabalho.\n\nSe você tem documentos ou contratos que envolvem essa situação, leve a um advogado de sua confiança para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitotrabalhista #rescisaotrabalhista #cltexplicada #verbasrescisorias #informacaojuridica #dicasjuridicas #direitodotrabalhador",
    "conferir": [
-    "CLT, art. 477 (recibo com natureza e valor de cada parcela, quitação só das parcelas discriminadas, prazo de dez dias, compensação limitada a um mês de remuneração, anotação na carteira): reconferir o texto vigente no Planalto.",
+    "Conferido em 30/11/2026: CLT, art. 477, na base Jusratio. Slide 6 corrigido: o § 10 exige que a comunicação da dispensa tenha sido realizada.",
     "Decisão do advogado em 28/11/2026: manter a foto da capa como está."
    ],
    "data_original": "2027-01-08",
@@ -393,8 +393,8 @@
    "pasta": "posts 02/17_2026-12-18_equiparacao-hospitalar-requisitos",
    "legenda": "Sua clínica pode ser tratada como hospital no IRPJ e na CSLL?\n\nA Lei 9.249/1995 prevê base de cálculo reduzida para serviços hospitalares, desde que a prestadora seja sociedade empresária e atenda às normas da Anvisa. O STJ, no Tema 217, entende que serviço hospitalar é o que se volta diretamente à promoção da saúde, sem exigir estrutura de internação, e que simples consultas ficam de fora. A redução alcança só a receita desses serviços.\n\nSe o tema te lembrou a sua clínica, leve seus documentos e contratos a um advogado de sua confiança para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#equiparacaohospitalar #lucropresumido #direitotributario #clinicasmedicas #clinicasodontologicas #planejamentotributario #informacaojuridica #direitoempresarial",
    "conferir": [
-    "Lei 9.249/1995, art. 15 e art. 20: reconferir o texto vigente no Planalto.",
-    "Tema 217/STJ (REsp 1.116.399): reconferir a ementa completa no portal do STJ."
+    "Conferido em 30/11/2026: Lei 9.249/1995, arts. 15 e 20, e LC 224/2025, art. 4º, § 5º, na base Jusratio. Slide 2 corrigido: acréscimo de 10% nos percentuais sobre a receita anual acima de R$ 5 milhões. Discussões judiciais sobre a LC 224 não examinadas.",
+    "Conferido em 30/11/2026: Tema 217/STJ (REsp 1.116.399): enunciado da tese na base Jusratio; ementa completa não relida."
    ],
    "data_original": "2027-01-11",
    "aprovado": true,
@@ -712,6 +712,7 @@
    "pasta": "posts 06/51_2027-01-05_Tributario_fator-r-folha",
    "legenda": "O Fator R relaciona folha e receita acumuladas para determinadas atividades do Simples Nacional. Seu acompanhamento exige dados corretos e não autoriza estruturas artificiais.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#FatorR #SimplesNacional #ClínicasMédicas #ClínicasOdontológicas",
    "conferir": [
+    "Conferido em 30/11/2026: a LC 214/2025, art. 517, altera os §§ 5º-K e 24 do art. 18 da LC 123 a partir de 2027 (doze meses antecedentes ao mês anterior ao da apuração). A arte é genérica e compatível.",
     "LC 123/2006, art. 18, §§ 5º-J, 5º-K e 5º-M (28% e doze meses anteriores). A composição da folha (§ 24) e a Resolução CGSN 140/2018 não foram relidas.",
     "Reconfirmar: LC nº 123/2006; Resolução CGSN nº 140/2018; Perguntas e Respostas e Manual do PGDAS-D oficiais."
    ],
@@ -757,6 +758,7 @@
    "pasta": "posts 06/54_2027-01-07_Tributario_issqn-pessoalidade",
    "legenda": "O ISSQN fixo das sociedades profissionais exige análise da prestação pessoal, da responsabilidade dos profissionais, da estrutura societária e da legislação municipal.\n\nO regime de alíquota fixa do ISS tem base no art. 9º, §§ 1º e 3º, do Decreto-Lei nº 406/1968, referido pelo STJ no Tema 1323.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #DireitoTributário #ClínicasMédicas",
    "conferir": [
+    "Conferido em 30/11/2026: DL 406/1968, art. 9º, §§ 1º e 3º, lido no Planalto; tese do Tema 1323/STJ na base Jusratio.",
     "STJ, Tema 1323. A arte menciona só a LC 116/2003; a base do ISS fixo é o DL 406/1968, art. 9º, citado na tese. Frase acrescentada à legenda. O texto do DL 406 não foi relido; lei municipal a conferir. O título da capa avança sobre a foto.",
     "Reconfirmar: Decreto-Lei nº 406/1968, art. 9º; LC nº 116/2003; legislação municipal; jurisprudência oficial atualizada."
    ],
@@ -937,6 +939,7 @@
    "pasta": "posts 07/66_2027-01-15_Tributario_issqn-multidisciplinar",
    "legenda": "Sociedades multidisciplinares exigem análise específica para o ISSQN fixo. Profissões, sócios, responsabilidades, operação e lei municipal devem ser considerados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #DireitoTributário #GestãoNaSaúde",
    "conferir": [
+    "Conferido em 30/11/2026: DL 406/1968, art. 9º, §§ 1º e 3º, lido no Planalto.",
     "Compatível com os requisitos cumulativos do STJ, Tema 1323. DL 406/1968 não relido; lei municipal a conferir. O encerramento tem título sobre a foto.",
     "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal; jurisprudência oficial."
    ],
@@ -952,7 +955,7 @@
    "pasta": "posts 07/67_2027-01-18_Tributario_saude-reducao-ibs-cbs",
    "legenda": "A legislação da Reforma Tributária prevê tratamento específico para determinados serviços de saúde. A aplicação não é automática e depende da classificação e dos requisitos vigentes.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #IBS #CBS #ServiçosDeSaúde",
    "conferir": [
-    "LC 214/2025, art. 130: a redução alcança os serviços de saúde relacionados no Anexo III (a arte não cita percentual). Anexo III não lido.",
+    "Conferido em 30/11/2026: LC 214/2025, art. 130, na base Jusratio: redução de 60% para os serviços de saúde do Anexo III (a arte não cita percentual).",
     "Reconfirmar: EC nº 132/2023; LC nº 214/2025; LC nº 227/2026; regulamentos e orientações oficiais da Receita Federal e do CGIBS."
    ],
    "slides": 6,
