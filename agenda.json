@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11.",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22.",
  "posts": [
   {
    "n": 3,
@@ -164,9 +164,9 @@
    "data": "2026-12-07",
    "tema": "Não, o patrimônio pessoal do sócio nem sempre fica blindado.",
    "pasta": "posts 04/14_2026-12-01_Empresarial_limitada-patrimonio-pessoal",
-   "legenda": "Não, o patrimônio pessoal do sócio nem sempre fica blindado.\n\nNa sociedade limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital (CC, art. 1.052). A lei prevê exceções, como a desconsideração da personalidade jurídica por abuso (CC, art. 50) e a responsabilidade pessoal do administrador em certos tributos (CTN, art. 135).\n\nCada caso tem detalhes próprios. Se você se identificou com algum ponto, busque a orientação de um advogado de sua confiança para avaliar a sua situação concreta.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoempresarial #sociedadelimitada #desconsideracao #patrimoniopessoal #empresas #informacaojuridica #direitocivil",
+   "legenda": "Não, o patrimônio pessoal do sócio nem sempre fica blindado.\n\nNa sociedade limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital (CC, art. 1.052). A lei prevê exceções, como a desconsideração da personalidade jurídica por abuso, a requerimento da parte ou do Ministério Público (CC, art. 50), e a responsabilidade pessoal de diretores, gerentes e representantes por tributos resultantes de atos com excesso de poderes ou infração de lei, contrato social ou estatutos (CTN, art. 135, III).\n\nCada caso tem detalhes próprios. Se você se identificou com algum ponto, busque a orientação de um advogado de sua confiança para avaliar a sua situação concreta.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoempresarial #sociedadelimitada #desconsideracao #patrimoniopessoal #empresas #informacaojuridica #direitocivil",
    "conferir": [
-    "Reconferir no Planalto CC, arts. 49-A, 50 e 1.052 e CTN, art. 135.",
+    "Conferido em 30/11/2026: CC, arts. 49-A, 50 e 1.052, e CTN, art. 135, na base Jusratio. Legenda completada.",
     "Não foi citada jurisprudência (STJ sobre desconsideração e responsabilidade do sócio-gerente em execução fiscal). Se o escritório quiser, é preciso pesquisar e verificar antes.",
     "Evitar dar a entender que a desconsideração é frequente ou automática: o texto diz apenas que a lei prevê a hipótese."
    ],
@@ -182,7 +182,7 @@
    "pasta": "posts 04/15_2026-12-02_Trabalhista_ferias",
    "legenda": "Férias: o que a lei diz sobre prazo e divisão\n\nApós cada 12 meses de contrato, o empregado tem direito a férias (CLT, art. 130), com acréscimo de pelo menos um terço (CF, art. 7º, XVII). A concessão ocorre nos 12 meses seguintes (art. 134), com possibilidade de divisão em até três períodos, com concordância do empregado. Férias concedidas fora do prazo são pagas em dobro (art. 137).\n\nSe você tem documentos ou contratos que envolvem essa situação, leve a um advogado de sua confiança. A análise individual é o único caminho para identificar o que se aplica ao seu caso.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitodotrabalho #ferias #clt #direitotrabalhista #rh #informacaojuridica #empresas",
    "conferir": [
-    "Reconferir no Planalto o texto vigente dos arts. 130, 134 e 137 da CLT.",
+    "Conferido em 30/11/2026: CLT, arts. 130, 134 e 137, e CF, art. 7º, XVII, na base Jusratio.",
     "Não foram tratados abono pecuniário (art. 143) nem prazo de pagamento (art. 145), que não foram verificados nesta rodada."
    ],
    "data_original": "2026-12-02",
@@ -197,7 +197,7 @@
    "pasta": "posts 04/16_2026-12-03_Agrario_itr-contribuinte",
    "legenda": "ITR: quem é o contribuinte e quando nasce o imposto?\n\nO ITR é de apuração anual e tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, fora da zona urbana, em 1º de janeiro de cada ano (Lei 9.393/1996, art. 1º). Contribuinte é o proprietário, o titular do domínio útil ou o possuidor a qualquer título (art. 4º).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança que atue na área para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoagrario #itr #impostoterritorialrural #produtorrural #agronegocio #direitotributario #informacaojuridica",
    "conferir": [
-    "Reconferir no Planalto os arts. 1º e 4º da Lei 9.393/1996.",
+    "Conferido em 30/11/2026: Lei 9.393/1996, arts. 1º e 4º, na base Jusratio.",
     "Não foram tratados imunidade, isenção, alíquotas, VTN, DITR e prazos de entrega, que não foram verificados nesta rodada."
    ],
    "data_original": "2026-12-03",
@@ -212,9 +212,7 @@
    "pasta": "posts 01/08_2026-11-27_iss-faq",
    "legenda": "Você sabe as respostas para as dúvidas mais comuns sobre o ISS?\n\nO ISS é imposto municipal, incide sobre os serviços da lista anexa à LC 116/2003, que inclui medicina, clínicas e odontologia, e tem alíquota entre 2% e 5%, definida por cada Município. Há regime diferenciado, por alíquota fixa, para sociedades uniprofissionais que cumprem requisitos, e o Simples Nacional, em regra, inclui o ISS na guia única. A Constituição prevê a extinção do ISS a partir de 2033.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança que atue na área para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#issqn #direitotributario #clinicasmedicas #clinicasodontologicas #simplesnacional #planejamentotributario #informacaojuridica",
    "conferir": [
-    "LC 116/2003 (arts. 1º, 8º e 8º-A e lista), LC 123/2006 (art. 13, VIII) e DL 406/1968 (art. 9º): reconferir no Planalto.",
-    "Tema 1323/STJ: reconferir no portal do STJ.",
-    "Alíquotas de 2% a 5% e a extinção do ISS a partir de 2033 (ADCT, arts. 128 e 129): conferir no texto vigente."
+    "Conferido em 30/11/2026: LC 116/2003 (arts. 8º, 8º-A e lista), LC 123/2006, art. 13, VIII, ADCT, arts. 128 e 129, e tese do Tema 1323/STJ, na base Jusratio; DL 406/1968, art. 9º, no Planalto. Slide 7 corrigido: a redução gradual está no art. 128."
    ],
    "data_original": "2026-12-04",
    "aprovado": true,
@@ -228,7 +226,7 @@
    "pasta": "posts 01/09_2026-11-30_erros-sociedade",
    "legenda": "Você conferiu com atenção o contrato social da sua empresa?\n\nCinco erros costumam aparecer: escolher o tipo de sociedade sem entender a diferença entre empresária e simples, registrar no órgão errado, deixar o contrato incompleto, combinar mudanças fora do contrato e misturar o patrimônio pessoal com o da empresa. O Código Civil trata cada ponto nos arts. 49-A, 50, 982, 985, 997 e 1.150.\n\nSe você tem documentos ou contratos que envolvem essa situação, leve a um advogado de sua confiança. A análise individual é o único caminho para identificar o que se aplica ao seu caso.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoempresarial #contratosocial #sociedadeempresaria #codigocivil #informacaojuridica #educacaojuridica #empreendedorismo",
    "conferir": [
-    "Código Civil, arts. 49-A, 50, 982, 985, 997 e 1.150: reconferir o texto vigente no Planalto. O art. 49-A foi lido também na Lei 13.874/2019, art. 7º."
+    "Conferido em 30/11/2026: CC, arts. 49-A, 50, 982, 985, 997 e 1.150, na base Jusratio. Slide 5 ajustado ao art. 997, parágrafo único."
    ],
    "data_original": "2026-12-07",
    "aprovado": true,
@@ -242,8 +240,7 @@
    "pasta": "posts 04/19_2026-12-08_Empresarial_recuperacao-judicial-quem-pode",
    "legenda": "Recuperação judicial: quem pode pedir, segundo a lei?\n\nA Lei 11.101/2005 prevê a recuperação judicial para viabilizar a superação da crise econômico-financeira do devedor (art. 47). Pode requerê-la quem exerce regularmente suas atividades há mais de dois anos e cumpre os demais requisitos do art. 48. Há também a recuperação extrajudicial (art. 161).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança que atue na área para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoempresarial #recuperacaojudicial #lei11101 #empresas #direitoconcursal #informacaojuridica #gestaoempresarial",
    "conferir": [
-    "Reconferir no Planalto a redação vigente dos arts. 47, 48 e 161 da Lei 11.101/2005.",
-    "Slide 4 resume o art. 48, I a IV; reler o inciso IV (condenação por crimes da lei) antes de publicar.",
+    "Conferido em 30/11/2026: Lei 11.101/2005, arts. 47, 48 e 161, na base Jusratio. Slide 4 completado: o art. 48, I, exige sentença transitada em julgado.",
     "Sem promessa de resultado: o texto descreve requisitos legais, não sugere que a recuperação seja adequada a qualquer empresa."
    ],
    "data_original": "2026-12-08",
@@ -275,6 +272,7 @@
    "pasta": "posts 04/21_2026-12-10_Agrario_funrural-adi-4395",
    "legenda": "Funrural: o que o STF decidiu em outubro de 2026?\n\nSegundo o Informativo 1.234 do STF, em 15/10/2026 o Plenário, na ADI 4.395, entendeu que a cobrança do Funrural do empregador rural pessoa física (e a sub-rogação dos adquirentes) é formalmente inconstitucional no período anterior a 1º/01/2018, sem modulação de efeitos por ora. O tema tem histórico no STF (RE 596.177 e RE 718.874, Tema 669).\n\nSe você tem documentos ou contratos que envolvem essa situação, leve a um advogado de sua confiança. A análise individual é o único caminho para identificar o que se aplica ao seu caso.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#funrural #direitoagrario #agronegocio #produtorrural #stf #direitotributario #informacaojuridica",
    "conferir": [
+    "Conferido em 30/11/2026: Informativo STF 1.234 relido (base Jusratio), com as teses do RE 596.177 e do RE 718.874; sem modulação. Acórdão da ADI 4.395 não localizado.",
     "Conferido em 28/11/2026 (Jusratio): a base continua trazendo só o resumo editorial do Informativo 1.234 sobre a ADI 4.395; o STF já cita a ADI 4.395 como precedente em decisão de 11/11/2026 (Rcl 98111 AgR). O post atribui o conteúdo ao informativo.",
     "Ler o acórdão da ADI 4.395 quando publicado e conferir eventual modulação de efeitos.",
     "Lei 8.212/1991, art. 25: conferido em 10/11/2026."
@@ -291,7 +289,7 @@
    "pasta": "posts 01/10_2026-12-02_glossario-sociedades",
    "legenda": "Sociedade empresária ou simples: você sabe a diferença entre os termos?\n\nEmpresário, sociedade empresária, sociedade simples, sociedade limitada, contrato social e personalidade jurídica são termos do Código Civil que definem como uma empresa nasce e se organiza. Entender cada um ajuda a ler o contrato social e a conferir requisitos previstos em outras leis.\n\nCada um desses institutos tem regras próprias e consequências diferentes. Para identificar qual se aplica à sua situação, procure um advogado de sua confiança para uma análise individual.\n\nSalve esse post para consultar quando precisar.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#direitoempresarial #sociedadeempresaria #contratosocial #codigocivil #glossariojuridico #informacaojuridica #educacaojuridica",
    "conferir": [
-    "Código Civil, arts. 49-A, 966, 982, 985, 997, 1.052 e 1.150: reconferir o texto vigente no Planalto."
+    "Conferido em 30/11/2026: CC, arts. 49-A, 966, 982, 985, 997, 1.052 e 1.150, na base Jusratio. Slide 4: redação corrigida (art. 966, parágrafo único)."
    ],
    "data_original": "2026-12-11",
    "aprovado": true,
@@ -412,8 +410,8 @@
    "pasta": "posts 05/30_2026-12-11_Tributario_obrigacao-principal-e-acessoria",
    "legenda": "Recolher o tributo é apenas parte da conformidade. Declarações, notas, registros e demais obrigações formais também precisam ser corretamente cumpridos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ObrigaçõesFiscais #ComplianceFiscal #GestãoTributária #DireitoTributário",
    "conferir": [
-    "CTN, art. 113, §§ 1º a 3º.",
-    "Reconfirmar: Arts. 113 a 115 do Código Tributário Nacional; normas específicas de cada obrigação."
+    "Conferido em 30/11/2026: CTN, art. 113, na base Jusratio. Arts. 114 e 115 e normas específicas não relidos; não são citados no post.",
+    "CTN, art. 113, §§ 1º a 3º."
    ],
    "slides": 6,
    "aprovado": true,
