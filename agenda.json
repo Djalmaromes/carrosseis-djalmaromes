@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29. Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 75 a 89 (6 imagens cada).",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29. Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 75 a 89 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 90 a 104 (6 imagens cada).",
  "posts": [
   {
    "n": 3,
@@ -1287,6 +1287,231 @@
    "conferir": [
     "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
     "Reconfirmar: Legislação tributária; normas da ANS; contratos e normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 90,
+   "data": "2027-02-02",
+   "hora": "17:00",
+   "tema": "Simples Nacional: atividades distintas exigem segregação no PGDAS-D",
+   "pasta": "posts 09/90_2027-02-02_Tributario_simples-segregacao-pgdas",
+   "legenda": "No PGDAS-D, a classificação das receitas deve refletir cada atividade efetivamente realizada. CNAE e faturamento total, isoladamente, não bastam.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#SimplesNacional #PGDASD #SegregaçãoDeReceitas #PlanejamentoTributário",
+   "conferir": [
+    "A arte é genérica. Para 2027, as tabelas e os procedimentos de declaração do Simples foram atualizados para IBS e CBS (Resolução CGSN 196/2026, segundo notícia da Secom de 25/11/2026). Texto da resolução e manual do PGDAS-D não lidos.",
+    "Reconfirmar: LC nº 123/2006; Resolução CGSN nº 140/2018; Manual do PGDAS-D vigente."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 91,
+   "data": "2027-02-03",
+   "hora": "08:00",
+   "tema": "Telemedicina: documentação e tributação precisam acompanhar o atendimento",
+   "pasta": "posts 09/91_2027-02-03_Tributario_telemedicina",
+   "legenda": "Na telemedicina, a jornada digital deve integrar prontuário, consentimento, faturamento, nota fiscal e proteção de dados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Telemedicina #ClínicasMédicas #LGPD #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 14.510/2022; LGPD; normas do CFM; LC nº 116/2003; legislação municipal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 92,
+   "data": "2027-02-03",
+   "hora": "17:00",
+   "tema": "Equiparação hospitalar: cada período precisa de prova",
+   "pasta": "posts 09/92_2027-02-03_Tributario_equiparacao-prova-por-periodo",
+   "legenda": "Na equiparação hospitalar, a comprovação deve ser organizada por período. Documentos atuais não demonstram automaticamente situações pretéritas.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #ProvaDocumental #PlanejamentoTributário #ClínicasMédicas",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 9.249/1995; atos da Receita Federal; normas sanitárias; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 93,
+   "data": "2027-02-04",
+   "hora": "08:00",
+   "tema": "Split payment: por que o fluxo financeiro merece atenção?",
+   "pasta": "posts 09/93_2027-02-04_Tributario_split-payment",
+   "legenda": "O split payment conecta pagamento e recolhimento de IBS/CBS. Seus efeitos operacionais dependerão da regulamentação, do cronograma e dos meios utilizados.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #SplitPayment #IBS #CBS",
+   "conferir": [
+    "LC 214/2025, arts. 31 a 33, e Decreto 12.955/2026, arts. 28, 29 e 33, na base Jusratio: o split payment está previsto, com implantação gradual em ao menos duas etapas, definidas por ato conjunto da Receita Federal e do CGIBS. Notícias (fontes não oficiais) indicam início facultativo entre empresas no 2º semestre de 2027; ato conjunto com datas não localizado. A arte é compatível; reconferir na semana da publicação.",
+    "Reconfirmar: EC nº 132/2023; LC nº 214/2025; LC nº 227/2026; atos da Receita Federal e do CGIBS."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 94,
+   "data": "2027-02-04",
+   "hora": "17:00",
+   "tema": "Planos próprios e pagamentos antecipados em clínicas odontológicas",
+   "pasta": "posts 09/94_2027-02-04_Tributario_odontologia-planos-antecipados",
+   "legenda": "Planos próprios e pacotes odontológicos exigem controle entre contrato, recebimento, utilização e eventual cancelamento.\n\nAtenção: programa pago de assistência continuada pode ser enquadrado como plano privado de assistência à saúde, atividade sujeita às regras e à autorização da ANS (Lei 9.656/1998, arts. 1º e 8º). O enquadramento depende do modelo concreto.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #GestãoOdontológica #Contratos #ConformidadeFiscal",
+   "conferir": [
+    "Lei 9.656/1998, arts. 1º (I e § 1º), 8º e 9º, na base Jusratio: plano privado é prestação continuada de serviços ou cobertura de custos, a preço pré ou pós-estabelecido, por prazo indeterminado, sem limite financeiro; operadoras dependem de autorização e registro na ANS. A arte fala em \"planos próprios\" e não faz essa advertência; frase acrescentada à legenda. Normas da ANS não examinadas.",
+    "Reconfirmar: CDC; legislação tributária do regime; normas profissionais e contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 95,
+   "data": "2027-02-05",
+   "hora": "08:00",
+   "tema": "Como o valor do ISSQN fixo é definido?",
+   "pasta": "posts 09/95_2027-02-05_Tributario_issqn-calculo-do-valor",
+   "legenda": "O ISSQN fixo não possui valor nacional. Critérios, unidade fiscal, periodicidade e atualizações dependem da legislação municipal.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #ISSQN #DireitoMunicipal #SociedadesProfissionais",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação municipal vigente."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 96,
+   "data": "2027-02-05",
+   "hora": "17:00",
+   "tema": "Mapa de riscos fiscais: prioridade com fundamento",
+   "pasta": "posts 09/96_2027-02-05_Tributario_mapa-de-riscos-fiscais",
+   "legenda": "O mapa de riscos fiscais organiza fatos, evidências, impacto e providências. Sua função é orientar prioridades, não transformar hipóteses em certezas.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#RiscoFiscal #ComplianceTributário #GestãoDeRiscos #SegurançaJurídica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação aplicável a cada risco; atos e orientações oficiais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 97,
+   "data": "2027-02-10",
+   "hora": "08:00",
+   "tema": "Pacotes hospitalares: preço global exige memória de composição",
+   "pasta": "posts 09/97_2027-02-10_Tributario_pacotes-hospitalares",
+   "legenda": "O preço global de um pacote hospitalar não elimina a necessidade de conhecer seus componentes, exceções, custos e responsabilidades.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #PacotesHospitalares #FaturamentoHospitalar #GestãoHospitalar",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária; contratos com operadoras; normas da ANS e contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 98,
+   "data": "2027-02-10",
+   "hora": "17:00",
+   "tema": "Patrimônio e operação: por que separar funções?",
+   "pasta": "posts 09/98_2027-02-10_Tributario_patrimonio-e-operacao",
+   "legenda": "A separação entre patrimônio e operação pode ser analisada sob perspectivas de governança, risco e sucessão. Ela não deve ser criada sem propósito e substância.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#OrganizaçãoSocietária #HoldingPatrimonial #Governança #PlanejamentoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; legislação tributária e registral; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 99,
+   "data": "2027-02-11",
+   "hora": "08:00",
+   "tema": "Equipamentos médicos: comprar, financiar ou locar?",
+   "pasta": "posts 09/99_2027-02-11_Tributario_equipamentos-medicos",
+   "legenda": "Compra, financiamento e locação de equipamentos médicos possuem efeitos distintos. A comparação deve considerar custo total, operação, contrato e regime.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #EquipamentosMédicos #PlanejamentoTributário #GestãoFinanceira",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária do regime; Código Civil; normas contábeis aplicáveis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 100,
+   "data": "2027-02-11",
+   "hora": "17:00",
+   "tema": "ISSQN fixo e atuação em mais de um município",
+   "pasta": "posts 09/100_2027-02-11_Tributario_issqn-mais-de-um-municipio",
+   "legenda": "Sociedades profissionais que atuam em mais de um município devem mapear estabelecimento, incidência, cadastro, emissão fiscal e legislação local.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #ISSQN #SociedadesProfissionais #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: LC nº 116/2003; Decreto-Lei nº 406/1968; legislações municipais; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 101,
+   "data": "2027-02-12",
+   "hora": "08:00",
+   "tema": "Estoque de insumos odontológicos: pequenas perdas também precisam de registro",
+   "pasta": "posts 09/101_2027-02-12_Tributario_odontologia-estoque-de-insumos",
+   "legenda": "Insumos odontológicos exigem controle desde a aquisição até o consumo ou descarte. Diferenças de estoque devem possuir justificativa documental.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #ControleDeEstoque #ConformidadeFiscal #GestãoOdontológica",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Normas sanitárias e ambientais; legislação tributária; normas contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 102,
+   "data": "2027-02-12",
+   "hora": "17:00",
+   "tema": "Mudança operacional após a equiparação hospitalar",
+   "pasta": "posts 09/102_2027-02-12_Tributario_equiparacao-mudanca-operacional",
+   "legenda": "Alterações na operação podem modificar as premissas usadas na equiparação hospitalar. O acompanhamento dos requisitos deve ser contínuo.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #GestãoDeRiscos #ConformidadeFiscal #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 9.249/1995; atos da Receita Federal; decisão ou ato aplicável; normas sanitárias."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 103,
+   "data": "2027-02-15",
+   "hora": "08:00",
+   "tema": "Pagamentos ao corpo clínico: retenções e documentos",
+   "pasta": "posts 09/103_2027-02-15_Tributario_pagamentos-ao-corpo-clinico",
+   "legenda": "Pagamentos ao corpo clínico precisam vincular prestador, contrato, serviço, documento fiscal e retenções eventualmente aplicáveis.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #CorpoClínico #RetençõesTributárias #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária, previdenciária e trabalhista; atos da Receita Federal."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 104,
+   "data": "2027-02-15",
+   "hora": "17:00",
+   "tema": "Indicadores tributários: acompanhar para compreender",
+   "pasta": "posts 09/104_2027-02-15_Tributario_indicadores-tributarios",
+   "legenda": "Indicadores tributários ajudam a compreender a evolução da operação, desde que sejam interpretados em conjunto com os fatos e documentos de cada período.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#PlanejamentoTributário #Indicadores #GestãoTributária #GestãoEmpresarial",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação do regime; documentos contábeis e fiscais."
    ],
    "slides": 6,
    "aprovado": true,
