@@ -5,7 +5,7 @@
   "08:00",
   "17:00"
  ],
- "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29. Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 75 a 89 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 90 a 104 (6 imagens cada).",
+ "autorizacao": "Em 28/11/2026 o advogado autorizou, no chat, a publicação de todos os posts desta agenda, dois por dia, sem aprovação individual por e-mail. Posts com retido=true não são publicados. Em 30/11/2026 o advogado aprovou, no chat, os posts 30 a 44 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat, os posts 46 a 59 (6 imagens cada). Posts já publicados são marcados com retido=true. Em 30/11/2026 o advogado aprovou, no chat, os posts 60 a 74 (6 imagens cada). Em 30/11/2026, correções jurídicas autorizadas no chat (\"Verifique e pode fazer correções se necessário\"): legendas dos posts 8, 11, 25, 26, 27 e 60 e slide 3 do post 11. Em 30/11/2026, correções autorizadas no chat (\"Sim aprovo às cinco\"): legenda do post 14 e um slide em cada um dos posts 17, 18, 19 e 22. Em 30/11/2026, correções autorizadas no chat (\"resposta 1: Aprovo as duas\"): legenda e slides 2 e 3 do post 24 e capa do post 23. Em 30/11/2026, correções autorizadas no chat (\"Aprovo as duas\"): slide 6 do post 28 e slide 2 do post 29. Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 75 a 89 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 90 a 104 (6 imagens cada). Em 30/11/2026 o advogado aprovou, no chat (\"Aprovo os 15\"), os posts 105 a 119 (6 imagens cada).",
  "posts": [
   {
    "n": 3,
@@ -1512,6 +1512,231 @@
    "conferir": [
     "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
     "Reconfirmar: CTN; legislação do regime; documentos contábeis e fiscais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 105,
+   "data": "2027-02-16",
+   "hora": "08:00",
+   "tema": "Contratos de longo prazo na saúde diante do IBS e da CBS",
+   "pasta": "posts 10/105_2027-02-16_Tributario_contratos-longo-prazo-ibs-cbs",
+   "legenda": "Contratos de longo prazo na saúde devem ser revisados à luz da transição para IBS e CBS, especialmente quanto a preço, tributos, reequilíbrio, documentos e responsabilidades.\n\nNos contratos com a Administração Pública firmados antes da LC 214/2025, o reequilíbrio pelo impacto do IBS e da CBS, quando comprovado o desequilíbrio, tem procedimento próprio, com pedido durante a vigência e antes de eventual prorrogação. Essas regras não se aplicam aos contratos privados (LC 214/2025, arts. 373 a 376).\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ReformaTributária #IBS #CBS #ContratosNaSaúde",
+   "conferir": [
+    "LC 214/2025, arts. 373 a 376, na base Jusratio: o capítulo de reequilíbrio alcança contratos administrativos e não se aplica aos privados; o pedido da contratada deve ser feito na vigência e antes de eventual prorrogação. A arte é genérica; frase acrescentada à legenda.",
+    "Reconfirmar: EC nº 132/2023; LC nº 214/2025; regulamentos e atos oficiais vigentes; contrato aplicável."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 106,
+   "data": "2027-02-16",
+   "hora": "17:00",
+   "tema": "Clínica, médico e paciente: quem presta, quem recebe e quem fatura?",
+   "pasta": "posts 10/106_2027-02-16_Tributario_quem-presta-recebe-fatura",
+   "legenda": "Em operações médicas, é importante distinguir quem presta o serviço, quem contrata, quem recebe e quem emite o documento fiscal. A coerência entre esses elementos sustenta a apuração.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #FaturamentoMédico #ConformidadeFiscal #GestãoTributária",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: LC nº 116/2003; legislação tributária do regime; contratos e normas profissionais aplicáveis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 107,
+   "data": "2027-02-17",
+   "hora": "08:00",
+   "tema": "ISSQN fixo: por que a responsabilidade pessoal dos profissionais importa?",
+   "pasta": "posts 10/107_2027-02-17_Tributario_issqn-responsabilidade-pessoal",
+   "legenda": "A responsabilidade pessoal dos profissionais é um dos elementos relevantes na análise do ISSQN fixo. O enquadramento depende do conjunto da operação e da legislação local.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #SociedadesProfissionais #ResponsabilidadeProfissional #DireitoMunicipal",
+   "conferir": [
+    "DL 406/1968, art. 9º, §§ 1º e 3º, lido no Planalto em 30/11/2026: o tratamento fixo se liga à prestação por profissionais que assumem responsabilidade pessoal. A arte é compatível. Lei municipal a conferir.",
+    "Reconfirmar: Decreto-Lei nº 406/1968, art. 9º; LC nº 116/2003; legislação municipal; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 108,
+   "data": "2027-02-17",
+   "hora": "17:00",
+   "tema": "OPME: rastreabilidade clínica, financeira e fiscal",
+   "pasta": "posts 10/108_2027-02-17_Tributario_opme-rastreabilidade",
+   "legenda": "A gestão de OPME deve conectar fornecedor, lote, entrada ou consignação, utilização, paciente, cobrança e eventual devolução. A trilha documental sustenta controles diversos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #OPME #Rastreabilidade #ComplianceHospitalar",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Normas sanitárias e regulatórias aplicáveis; legislação tributária; contratos e documentos fiscais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 109,
+   "data": "2027-02-18",
+   "hora": "08:00",
+   "tema": "Margem, folha e créditos: três variáveis na comparação de regimes",
+   "pasta": "posts 10/109_2027-02-18_Tributario_margem-folha-creditos",
+   "legenda": "Faturamento isolado não determina o regime tributário. Margem, folha, atividades, créditos admitidos e capacidade de controle precisam integrar a comparação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#LucroPresumido #LucroReal #SimplesNacional #PlanejamentoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: LC nº 123/2006; legislação do IRPJ e da CSLL; LC nº 214/2025; atos oficiais vigentes."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 110,
+   "data": "2027-02-18",
+   "hora": "17:00",
+   "tema": "Tratamento odontológico em etapas: como organizar o faturamento?",
+   "pasta": "posts 10/110_2027-02-18_Tributario_odontologia-tratamento-em-etapas",
+   "legenda": "Tratamentos odontológicos de longa duração exigem integração entre contrato, etapas executadas, recebimentos, ajustes e documentos fiscais.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #FaturamentoOdontológico #GestãoOdontológica #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CDC; LC nº 116/2003; legislação tributária do regime; normas profissionais e contábeis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 111,
+   "data": "2027-02-19",
+   "hora": "08:00",
+   "tema": "Exames e apoio diagnóstico: a classificação exige análise do serviço",
+   "pasta": "posts 10/111_2027-02-19_Tributario_exames-apoio-diagnostico",
+   "legenda": "Serviços de apoio diagnóstico devem ser examinados conforme a atividade efetivamente prestada, a forma empresarial, a conformidade sanitária e a documentação das receitas.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #ApoioDiagnóstico #ClínicasMédicas #DireitoTributário",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Lei nº 9.249/1995, arts. 15 e 20; atos da Receita Federal; normas sanitárias; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 112,
+   "data": "2027-02-19",
+   "hora": "17:00",
+   "tema": "Expansão da clínica: a revisão fiscal deve vir antes da mudança",
+   "pasta": "posts 10/112_2027-02-19_Tributario_expansao-da-clinica",
+   "legenda": "A abertura de unidade, inclusão de serviço ou aquisição de operação pode alterar obrigações fiscais, sanitárias, cadastrais e contratuais. A revisão deve anteceder a implementação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#RiscoFiscal #ExpansãoEmpresarial #ComplianceTributário #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação tributária e municipal; normas sanitárias; atos cadastrais e societários."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 113,
+   "data": "2027-02-22",
+   "hora": "08:00",
+   "tema": "Receitas hospitalares por contrato: conciliar antes de apurar",
+   "pasta": "posts 10/113_2027-02-22_Tributario_receitas-hospitalares-por-contrato",
+   "legenda": "Hospitais podem possuir diversas fontes pagadoras e regras de faturamento. A conciliação deve separar competência, valor apresentado, glosas, ajustes e recebimentos.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#Hospitais #ReceitaHospitalar #Conciliação #GestãoTributária",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária e contábil; contratos; normas da ANS e regras oficiais aplicáveis."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 114,
+   "data": "2027-02-22",
+   "hora": "17:00",
+   "tema": "Mais de uma empresa na saúde: substância deve acompanhar a forma",
+   "pasta": "posts 10/114_2027-02-22_Tributario_mais-de-uma-empresa",
+   "legenda": "Estruturas com mais de uma empresa exigem propósito, autonomia operacional, contratos, registros e fluxos coerentes. A forma societária deve corresponder à realidade econômica.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#OrganizaçãoSocietária #Governança #GruposDeSaúde #RiscoFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Código Civil; CTN; legislação tributária e contábil; documentos societários e contratuais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 115,
+   "data": "2027-02-23",
+   "hora": "08:00",
+   "tema": "ISSQN fixo: cadastro municipal e enquadramento material não se confundem",
+   "pasta": "posts 10/115_2027-02-23_Tributario_issqn-cadastro-municipal",
+   "legenda": "No ISSQN fixo, o procedimento cadastral municipal e os requisitos materiais devem ser examinados separadamente. Ambos precisam permanecer atualizados e coerentes.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ISSQNfixo #CadastroMunicipal #SociedadesProfissionais #ConformidadeFiscal",
+   "conferir": [
+    "O slide 3 anunciava \"Três planos distintos\" e listava cinco itens (o erro vem do roteiro). Versão proposta com o título \"Planos distintos\", sem outra alteração. A versão original está guardada nesta pasta.",
+    "Reconfirmar: Decreto-Lei nº 406/1968; LC nº 116/2003; legislação e procedimentos oficiais do município."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 116,
+   "data": "2027-02-23",
+   "hora": "17:00",
+   "tema": "Repasse médico não é simples movimentação financeira",
+   "pasta": "posts 10/116_2027-02-23_Tributario_repasse-medico",
+   "legenda": "Repasses a médicos ou empresas médicas devem estar vinculados a contratos, produção, documentos fiscais, retenções eventualmente aplicáveis e conciliação financeira.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasMédicas #RepasseMédico #RetençõesTributárias #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária, previdenciária e trabalhista; atos da Receita Federal; contratos."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 117,
+   "data": "2027-02-24",
+   "hora": "08:00",
+   "tema": "Equiparação hospitalar no Lucro Presumido: onde a análise começa e termina?",
+   "pasta": "posts 10/117_2027-02-24_Tributario_equiparacao-lucro-presumido",
+   "legenda": "A chamada equiparação hospitalar se relaciona a regras específicas de presunção do IRPJ e da CSLL. Ela não afasta automaticamente outros tributos ou obrigações.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#EquiparaçãoHospitalar #LucroPresumido #IRPJ #CSLL",
+   "conferir": [
+    "Lei 9.249/1995, arts. 15 e 20, consultada em 30/11/2026 na base Jusratio: a arte delimita o tema a IRPJ e CSLL e não cita percentuais. O acréscimo de 10% nos percentuais sobre receita anual acima de R$ 5 milhões (LC 224/2025, art. 4º, § 5º) não é mencionado nem contrariado.",
+    "Reconfirmar: Lei nº 9.249/1995, arts. 15 e 20; IN RFB nº 1.700/2017; normas sanitárias; jurisprudência oficial."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 118,
+   "data": "2027-02-24",
+   "hora": "17:00",
+   "tema": "Produção do dentista e receita da clínica não são a mesma informação",
+   "pasta": "posts 10/118_2027-02-24_Tributario_producao-dentista-receita-clinica",
+   "legenda": "A produção atribuída ao dentista, a receita da clínica e o pagamento ao profissional representam informações diferentes. O controle deve conciliá-las sem duplicação.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#ClínicasOdontológicas #GestãoOdontológica #RepasseProfissional #ConformidadeFiscal",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: Legislação tributária, previdenciária e trabalhista; contratos; normas profissionais."
+   ],
+   "slides": 6,
+   "aprovado": true,
+   "retido": false
+  },
+  {
+   "n": 119,
+   "data": "2027-02-25",
+   "hora": "08:00",
+   "tema": "Premissas do planejamento tributário: o que precisa ser documentado?",
+   "pasta": "posts 10/119_2027-02-25_Tributario_premissas-do-planejamento",
+   "legenda": "O planejamento tributário deve indicar quais dados, períodos, atividades e normas sustentam cada cenário. Sem premissas claras, comparações podem produzir conclusões incompletas.\n\nCada situação tem suas particularidades. Procure um advogado de sua confiança para uma análise individual.\n\nConteúdo informativo, não substitui consulta jurídica individual.\n\n#PlanejamentoTributário #GestãoTributária #SegurançaJurídica #GestãoNaSaúde",
+   "conferir": [
+    "Sem afirmação normativa específica; nenhuma divergência identificada na leitura. As normas indicadas no roteiro como \"a reconfirmar\" não foram relidas uma a uma.",
+    "Reconfirmar: CTN; legislação de cada regime; documentos fiscais, contábeis e societários."
    ],
    "slides": 6,
    "aprovado": true,
